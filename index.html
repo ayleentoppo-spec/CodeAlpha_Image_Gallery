@@ -1,0 +1,58 @@
+<!-- =========================
+     FILE: index.html
+========================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelNest Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar">
+        <div class="logo">
+            📌 PixelNest
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search images...">
+        </div>
+
+        <div class="menu">
+            <button class="filter-btn active" data-name="all">All</button>
+            <button class="filter-btn" data-name="nature">Nature</button>
+            <button class="filter-btn" data-name="travel">Travel</button>
+            <button class="filter-btn" data-name="food">Food</button>
+            <button class="filter-btn" data-name="art">Art</button>
+        </div>
+    </nav>
+
+    <!-- ================= GALLERY ================= -->
+    <div class="gallery" id="gallery">
+        <!-- Photos loaded from Unsplash API -->
+    </div>
+
+    <!-- ================= LIGHTBOX ================= -->
+    <div class="lightbox">
+        <span class="close">&times;</span>
+
+        <button class="prev">&#10094;</button>
+
+        <img class="lightbox-img" src="" alt="">
+
+        <button class="next">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
